@@ -35,6 +35,7 @@ Google Search Console 已经有生成式 AI 表现报告，Bing 也把引用和�
 | [FIBFLX](https://fibflx.com/) | 基于 Shopify 的女装独立站。 |
 | [DTCify](https://dtcify.com/) | DTC 方向的项目。 |
 | [Greatooly](https://greatooly.com/) | 应用项目。 |
+| [Cobalt Metal](https://cobaltmetal.cn/) | 中国钴金属进出口贸易网站，对接全球采购与品牌货源。 |
 
 
 ## 找我
