@@ -31,7 +31,7 @@ Google Search Console 已经有生成式 AI 表现报告，Bing 也把引用和�
 | --- | --- |
 | [SEO Signal](https://seosignal.app/) | 基于 Google Search Console 数据的 SEO 分析产品。 |
 | [AIJet](https://aijet.cc) | 帮你发现 AI 产品的工具导航。 |
-| [Osek AI](https://oesk.ai) | 我自己做的一组免费 SEO 工具。 |
+| [Osek AI](https://osek.ai) | 我自己做的一组免费 SEO 工具。 |
 | [FIBFLX](https://fibflx.com/) | 基于 Shopify 的女装独立站。 |
 | [DTCify](https://dtcify.com/) | DTC 方向的项目。 |
 | [Greatooly](https://greatooly.com/) | 应用项目。 |
